@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/cache",
+    "name": "pengdeyou/phpboot-cache",
     "description": "phpboot-cache —— 缓存统一抽象：缓存名规范、租户前缀、键组装、TTL、get-or-load、统计（零依赖，对齐家族 CACHE-BEHAVIOR 规范 C01~C20）",
     "type": "library",
     "license": "MIT",
